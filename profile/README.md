@@ -83,16 +83,8 @@ Free, self-paced AI training from WashU and from the companies behind the tools 
 
 ## 🛡️ Using AI responsibly at WashU
 
-| | Workspace | Use it for |
-|:-:|---|---|
-| 🟩 | **Claude Edu** | Everyday work, teaching, and research, *except* patient or participant health information |
-| 🟥 | **Claude Secure** | Protected health information (PHI), at the minimum necessary, under WashU's HIPAA agreement |
-
-- **Use approved AI tools** for your data and your intended use.
-- **See [ai.wustl.edu](https://ai.wustl.edu/)** for AI tools, approvals, and policies at WashU.
-- **Build your AI literacy.** See [WashU AI Literacy](https://ai.wustl.edu/ai-literacy/) for current offerings.
-- **Your IRB protocol or data use agreement still applies.** An approved tool doesn't mean your protocol allows it.
-- **Report privacy concerns promptly.** If patient information was entered into an unapproved AI tool, contact the HIPAA Privacy Office, even if it was unintentional.
+Before you use any AI tool with university data, check which tools are approved for your data and your intended use
+at **[ai.wustl.edu](https://ai.wustl.edu/)**.
 
 ## 💬 Questions
 
