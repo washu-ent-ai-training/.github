@@ -97,4 +97,4 @@ at **[ai.wustl.edu](https://ai.wustl.edu/)**.
 
 ---
 
-<p align="center"><sub>WashU IT Enterprise AI · Washington University in St. Louis<br>Materials are for education only and are not medical, statistical, legal, or regulatory advice.</sub></p>
+<p align="center"><sub>WashU IT Enterprise AI · Washington University in St. Louis<br>Materials are for education only and are not medical, statistical, legal, or regulatory advice.<br>For WashU internal use; see the <a href="https://github.com/washu-ent-ai-training/.github/blob/main/LICENSE">license</a>.</sub></p>
