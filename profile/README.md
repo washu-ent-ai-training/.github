@@ -15,6 +15,7 @@
 <p align="center">
   <a href="#-trainings">Trainings</a> ·
   <a href="#-guides">Guides</a> ·
+  <a href="#-keep-learning">Keep learning</a> ·
   <a href="#-how-to-use-these-materials">How to use them</a> ·
   <a href="#-using-ai-responsibly-at-washu">Responsible use</a> ·
   <a href="#-questions">Questions</a>
@@ -54,6 +55,18 @@ Reference guides and starter templates you can use anytime. Guides marked **DRAF
 | [**Claude Code Tips and Tricks**](https://github.com/washu-ent-ai-training/guide-claude-code-tips) `DRAFT` | Developers | Verified tips: CLAUDE.md, plan mode, permissions, hooks, skills, subagents, headless mode, safety, plus templates |
 | [**Codex Tips and Tricks**](https://github.com/washu-ent-ai-training/guide-codex-tips) `DRAFT` | Developers | Verified tips for OpenAI Codex: AGENTS.md, sandboxing, config, `codex exec`, MCP, review, safety, plus templates |
 
+## 🎓 Keep learning
+
+Free, self-paced AI training from WashU and from the companies behind the tools WashU provides.
+
+| | Where | What you'll find |
+|:-:|---|---|
+| 🎓 | **[WashU AI Literacy](https://ai.wustl.edu/ai-literacy/)** | WashU's own AI literacy training and responsible-use guidance. Start here |
+| 🟧 | **[Anthropic Academy](https://academy.claude.com/)** | Free courses on Claude: AI fluency for everyone, Claude for higher education, Claude Code, and building with the Claude API |
+| ⬛ | **[OpenAI Academy](https://academy.openai.com/)** | Free courses and recorded sessions: using ChatGPT at work, teaching and learning with AI, and building with Codex and the OpenAI API |
+
+<sub>Courses change often, so browse each catalog for the latest. Training from a vendor doesn't change which tools are approved for your data. See [ai.wustl.edu](https://ai.wustl.edu/).</sub>
+
 ## 🧭 How to use these materials
 
 1. **Open a training** from the table above and read its README. It lists every file and the steps in order.
@@ -75,7 +88,7 @@ Reference guides and starter templates you can use anytime. Guides marked **DRAF
 
 - **Use approved AI tools** for your data and your intended use.
 - **See [ai.wustl.edu](https://ai.wustl.edu/)** for AI tools, approvals, and policies at WashU.
-- **Build your AI literacy.** Search for "AI Literacy Program" in Workday Learning.
+- **Build your AI literacy.** See [WashU AI Literacy](https://ai.wustl.edu/ai-literacy/) for current offerings.
 - **Your IRB protocol or data use agreement still applies.** An approved tool doesn't mean your protocol allows it.
 - **Report privacy concerns promptly.** If patient information was entered into an unapproved AI tool, contact the HIPAA Privacy Office, even if it was unintentional.
 
