@@ -47,6 +47,7 @@ Reference guides and starter templates you can use anytime. Guides marked **DRAF
 
 | Guide | For | What you get |
 |---|---|---|
+| [**AI Literacy: Where to Learn**](https://github.com/washu-ent-ai-training/guide-ai-literacy) `DRAFT` | Everyone | Where to start learning AI: WashU AI Literacy plus one-page handouts for Anthropic Academy and OpenAI Academy, by audience and level |
 | [**Developer Tools Setup**](https://github.com/washu-ent-ai-training/guide-developer-tools) `DRAFT` | Anyone starting to code with AI | Install and use Git, GitHub Desktop, the GitHub CLI, VS Code, Python, Node.js, Go, C#/.NET and Claude Code, with safe habits and starter templates |
 | [**Claude Code at WashU**](https://github.com/washu-ent-ai-training/guide-claude-code-at-washu) `DRAFT` | Developers, research software engineers, researchers who code | Safe-use practices, what can and can't go in, guardrails, plus copy-ready `settings.json` and `CLAUDE.md` templates |
 | [**Codex at WashU**](https://github.com/washu-ent-ai-training/guide-codex-at-washu) `DRAFT` | Developers and researchers who code | Access steps, what can and can't go in (no PHI or FERPA data), guardrails, plus a careful `config.toml` and `AGENTS.md` |
@@ -67,7 +68,7 @@ Free, self-paced AI training from WashU and from the companies behind the tools 
 | 🟧 | **[Anthropic Academy](https://academy.claude.com/)** | Free courses on Claude: AI fluency for everyone, Claude for higher education, Claude Code, and building with the Claude API |
 | ⬛ | **[OpenAI Academy](https://academy.openai.com/)** | Free courses and recorded sessions: using ChatGPT at work, teaching and learning with AI, and building with Codex and the OpenAI API |
 
-<sub>Courses change often, so browse each catalog for the latest. Training from a vendor doesn't change which tools are approved for your data. See [ai.wustl.edu](https://ai.wustl.edu/).</sub>
+<sub>Not sure where to start? See the [AI Literacy guide](https://github.com/washu-ent-ai-training/guide-ai-literacy) for picks by audience and level. Courses change often, so browse each catalog for the latest. Training from a vendor doesn't change which tools are approved for your data. See [ai.wustl.edu](https://ai.wustl.edu/).</sub>
 
 ## 🧭 How to use these materials
 
