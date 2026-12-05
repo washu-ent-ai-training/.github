@@ -62,6 +62,8 @@ Free, self-paced AI training from WashU and from the companies behind the tools 
 | | Where | What you'll find |
 |:-:|---|---|
 | 🎓 | **[WashU AI Literacy](https://ai.wustl.edu/ai-literacy/)** | WashU's own AI literacy training and responsible-use guidance. Start here |
+| 🧰 | **[WashU AI Resources](https://ai.wustl.edu/resources/)** | Guides and resources from WashU for students, researchers, instructors, and staff |
+| ➕ | **[AI Extras](https://aiextras.wustl.edu/)** | Turn on training, plugins, skills, and connectors for the WashU AI tools you use (WashU login) |
 | 🟧 | **[Anthropic Academy](https://academy.claude.com/)** | Free courses on Claude: AI fluency for everyone, Claude for higher education, Claude Code, and building with the Claude API |
 | ⬛ | **[OpenAI Academy](https://academy.openai.com/)** | Free courses and recorded sessions: using ChatGPT at work, teaching and learning with AI, and building with Codex and the OpenAI API |
 
